@@ -1,7 +1,7 @@
 # Influenza Vaccine Predictions
 **Leveraging Pre-Vaccination Antibody Titers across Multiple Influenza H3N2 Variants to Forecast the Post-Vaccination Response**<br/>
 *Authors*: Hannah Stacey, Michael A. Carlock, James D. Allen, Hannah B. Hanley, Shane Crotty, Ted M. Ross, and Tal Einav<br/>
-https://doi.org/10.1101/2024.08.01.24311325<br/>
+https://doi.org/10.1016/j.ebiom.2025.105744<br/>
 
 
 In this work, we present an algorithm that uses an individual's pre-vaccination antibody titers against different influenza variants to predict their post-vaccination response. The repository is structured as follows:
